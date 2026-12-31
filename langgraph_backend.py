@@ -38,10 +38,13 @@ chatbot = graph.compile(checkpointer=checkpointer)
 # ):
 #     if message_chunk.content:
 #         print(message_chunk.content[0]['text'], end=' ', flush=True)
-Config={'configurable':{'thread_id':'thread-1'}}
-response=chatbot.invoke(
-    {"messages":[HumanMessage(content="what is ai ")]},
-   config={'configurable':{'thread_id':'thread-1'}}
-)
 
-print(chatbot.get_state(config=Config).values['messages'])
+
+
+# Config={'configurable':{'thread_id':'thread-1'}}
+# response=chatbot.invoke(
+#     {"messages":[HumanMessage(content="what is ai ")]},
+#    config={'configurable':{'thread_id':'thread-1'}}
+# )
+
+# print(chatbot.get_state(config=Config).values['messages'])
